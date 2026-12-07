@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ethics Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HOME SCREEN -->
+  <section id="home-screen" class="screen active">
+    <div class="home-card">
+      <p class="eyebrow">AN INTERACTIVE ETHICS GAME</p>
+      <h1>ETHICS GAME</h1>
+      <p class="home-description">
+        Explore difficult family situations and consider the consequences
+        of different decisions.
+      </p>
+      <button id="start-button" class="primary-button">START GAME</button>
+
+
+    <div class="ai-disclaimer">
+        <strong>AI Disclaimer</strong>
+        <p>
+            This game was developed with the assistance of artificial intelligence (AI) tools.
+            AI was used to help generate character voices, dialogue audio, and other creative
+            elements. The story, scenarios, ethical decisions, and overall game concept were
+            developed and organized by the creator. AI-generated content was reviewed and
+            incorporated as part of this educational project.
+        </p>
+    </div>
+
+    </div>
+  </section>
+
+  <!-- BACKSTORY AND CHARACTER LIST -->
+  <section id="content-screen" class="screen">
+    <div class="content-card">
+      <p class="eyebrow">ETHICS GAME</p>
+      <h1 id="content-title"></h1>
+      <div id="content-body"></div>
+      <button id="next-button" class="primary-button">NEXT</button>
+    </div>
+  </section>
+
+  <!-- STORY SCREEN -->
+  <section id="story-screen" class="screen">
+    <div id="scene-background"></div>
+
+    <div id="score-box" class="score-box hidden">
+      <div>DIVORCE: <span id="divorce-score">0</span></div>
+      <div>NO DIVORCE: <span id="no-divorce-score">0</span></div>
+    </div>
+
+    <div id="timer-box" class="timer-box hidden">
+      <span>TIME LEFT</span>
+      <strong id="timer-number">5</strong>
+    </div>
+
+    <div id="character-area" class="character-area">
+      <img id="character-image" alt="Character">
+    </div>
+
+    <!-- DIALOGUE -->
+    <div id="dialogue-panel" class="dialogue-panel hidden">
+      <div class="dialogue-heading">
+        <h2 id="speaker-name"></h2>
+      </div>
+      <p id="dialogue-text"></p>
+
+      <div class="dialogue-controls">
+        <button id="pause-button" class="secondary-button hidden">PAUSE</button>
+        <button id="continue-dialogue-button" class="primary-button hidden">NEXT</button>
+      </div>
+    </div>
+
+    <!-- OBJECT-ONLY SCENE -->
+    <div id="visual-only" class="visual-only hidden">
+      <img id="visual-only-image" alt="Scene object">
+      <p id="visual-only-caption"></p>
+      <button id="visual-next-button" class="primary-button">NEXT</button>
+    </div>
+
+    <!-- DECISION PANEL -->
+    <div id="decision-panel" class="decision-panel hidden">
+      <h2>WHAT SHOULD YOU DO?</h2>
+      <button id="divorce-choice" class="choice-button"></button>
+      <button id="stay-choice" class="choice-button"></button>
+    </div>
+  </section>
+
+  <!-- SCENARIO RESULT -->
+  <section id="result-screen" class="screen">
+    <div class="result-card">
+      <p class="eyebrow">SCENARIO COMPLETE</p>
+      <h1 id="result-title"></h1>
+      <p id="result-description"></p>
+      <p id="result-score" class="result-score"></p>
+      <button id="result-next-button" class="primary-button">NEXT SCENARIO</button>
+    </div>
+  </section>
+
+  <!-- FAILED RESULT -->
+  <section id="failed-screen" class="screen">
+    <div class="result-card">
+      <p class="eyebrow">SCENARIO RESULT</p>
+      <h1>TIME RAN OUT</h1>
+      <p>
+        You missed more decisions than you answered. This scenario has no
+        ending point.
+      </p>
+      <button id="failed-next-button" class="primary-button">CONTINUE</button>
+    </div>
+  </section>
+
+  <!-- TIE RESULT -->
+  <section id="tie-screen" class="screen">
+    <div class="result-card">
+      <p class="eyebrow">SCENARIO RESULT</p>
+      <h1>INCONSISTENT</h1>
+      <p>
+        Your decisions resulted in a tie. No point will be added to either
+        outcome.
+      </p>
+      <button id="tie-next-button" class="primary-button">CONTINUE</button>
+    </div>
+  </section>
+
+  <!-- FINAL RESULT -->
+  <section id="final-screen" class="screen">
+    <div class="result-card final-card">
+      <p class="eyebrow">YOUR FINAL RESULT</p>
+      <h1 id="final-title"></h1>
+      <img id="final-trophy" class="final-trophy" alt="Final trophy">
+      <p id="final-description"></p>
+      <p id="final-score" class="result-score"></p>
+      <button id="restart-button" class="primary-button">PLAY AGAIN</button>
+    </div>
+  </section>
+
+  <audio id="story-audio" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
